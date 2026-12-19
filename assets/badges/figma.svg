@@ -1,7 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="154" height="48" viewBox="0 0 154 48" role="img" aria-labelledby="title desc">
-<title id="title">Figma — currently learning</title><desc id="desc">Industrial graphite badge with red accent; this skill is currently being learned.</desc>
-<rect x="1" y="1" width="152" height="46" rx="7" fill="#24272b" stroke="#565b60"/>
-<path d="M8 1h4v46H8z" fill="#df4145"/>
-<text x="22" y="20" fill="#f0efec" font-family="Arial,sans-serif" font-size="13" font-weight="700">Figma</text>
-<text x="22" y="36" fill="#c14c4f" font-family="monospace" font-size="8" letter-spacing="1.2">TOOL · LEARNING</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="54" viewBox="0 0 176 54" role="img" aria-label="Figma — DESIGN">
+  <title>Figma</title>
+  <defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#30343a"/><stop offset="1" stop-color="#1d2025"/></linearGradient></defs>
+  <rect x="1" y="1" width="174" height="52" rx="9" fill="url(#panel)" stroke="#51565e"/>
+  <path d="M11 2h27" stroke="#ee4b50" stroke-width="2" stroke-linecap="round"/>
+  <rect x="8" y="9" width="36" height="36" rx="7" fill="#181b20" stroke="#42474f"/>
+  <svg x="15" y="16" width="22" height="22" viewBox="0 0 24 24" fill="#e6e8ec" color="#e6e8ec"><path d="M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117V7.51zm0 1.471H8.148c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02h3.117V1.471H8.148zm4.587 15.019H8.148c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v8.98zM8.148 8.981c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117V8.981H8.148zM8.172 24c-2.489 0-4.515-2.014-4.515-4.49s2.014-4.49 4.49-4.49h4.588v4.441c0 2.503-2.047 4.539-4.563 4.539zm-.024-7.51a3.023 3.023 0 0 0-3.019 3.019c0 1.665 1.365 3.019 3.044 3.019 1.705 0 3.093-1.376 3.093-3.068v-2.97H8.148zm7.704 0h-.098c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h.098c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.49-4.49 4.49zm-.097-7.509c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h.098c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-.098z"/></svg>
+  <text x="53" y="25" fill="#f0f1f3" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">Figma</text>
+  <text x="53" y="40" fill="#f1797c" font-family="monospace" font-size="9" letter-spacing=".65">DESIGN</text>
+  <path d="M164 9h4v4" fill="none" stroke="#717780" stroke-width="1.2"/>
 </svg>

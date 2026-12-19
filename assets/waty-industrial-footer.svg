@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="88" viewBox="0 0 1200 88" role="img" aria-labelledby="t d">
-  <title id="t">WaTY — learning by building</title><desc id="d">Graphite footer with a red technical line.</desc>
-  <defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#aaa" stroke-opacity=".12"/></pattern></defs>
-  <rect width="1200" height="88" rx="12" fill="#202327"/><rect width="1200" height="88" rx="12" fill="url(#g)"/>
-  <path d="M24 44h205l16-16h140" fill="none" stroke="#e44646" stroke-width="2"/><circle cx="385" cy="28" r="4" fill="#e44646"/>
-  <text x="600" y="50" text-anchor="middle" fill="#d6d7d8" font-family="monospace" font-size="14" letter-spacing="3">LEARNING BY BUILDING · ONE STEP AT A TIME</text>
-  <path d="M816 60h140l16-16h204" fill="none" stroke="#e44646" stroke-width="2"/><circle cx="816" cy="60" r="4" fill="#e44646"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="76" viewBox="0 0 1200 76" role="img" aria-label="Learning by building">
+  <title>Learning by building</title>
+  <rect width="1200" height="76" rx="12" fill="#24272d"/>
+  <rect x="1" y="1" width="1198" height="74" rx="11" fill="none" stroke="#515761"/>
+  <path d="M24 38h215l18-17h105m476 34h105l18-17h215" fill="none" stroke="#ee5158" stroke-width="2"/>
+  <circle cx="362" cy="21" r="3" fill="#ee5158"/><circle cx="838" cy="55" r="3" fill="#ee5158"/>
+  <text x="600" y="44" text-anchor="middle" fill="#dce0e5" font-family="monospace" font-size="15" letter-spacing="2">LEARNING BY BUILDING</text>
 </svg>

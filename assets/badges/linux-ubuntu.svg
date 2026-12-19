@@ -1,7 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="204" height="48" viewBox="0 0 204 48" role="img" aria-labelledby="title desc">
-<title id="title">Linux / Ubuntu — currently learning</title><desc id="desc">Industrial graphite badge with red accent; this skill is currently being learned.</desc>
-<rect x="1" y="1" width="202" height="46" rx="7" fill="#24272b" stroke="#565b60"/>
-<path d="M8 1h4v46H8z" fill="#df4145"/>
-<text x="22" y="20" fill="#f0efec" font-family="Arial,sans-serif" font-size="13" font-weight="700">Linux / Ubuntu</text>
-<text x="22" y="36" fill="#c14c4f" font-family="monospace" font-size="8" letter-spacing="1.2">SYSTEMS · LEARNING</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="54" viewBox="0 0 176 54" role="img" aria-label="Ubuntu — SYSTEM">
+  <title>Linux / Ubuntu</title>
+  <defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#30343a"/><stop offset="1" stop-color="#1d2025"/></linearGradient></defs>
+  <rect x="1" y="1" width="174" height="52" rx="9" fill="url(#panel)" stroke="#51565e"/>
+  <path d="M11 2h27" stroke="#ee4b50" stroke-width="2" stroke-linecap="round"/>
+  <rect x="8" y="9" width="36" height="36" rx="7" fill="#181b20" stroke="#42474f"/>
+  <svg x="15" y="16" width="22" height="22" viewBox="0 0 24 24" fill="#e6e8ec" color="#e6e8ec"><path d="M17.61.455a3.41 3.41 0 0 0-3.41 3.41 3.41 3.41 0 0 0 3.41 3.41 3.41 3.41 0 0 0 3.41-3.41 3.41 3.41 0 0 0-3.41-3.41zM12.92.8C8.923.777 5.137 2.941 3.148 6.451a4.5 4.5 0 0 1 .26-.007 4.92 4.92 0 0 1 2.585.737A8.316 8.316 0 0 1 12.688 3.6 4.944 4.944 0 0 1 13.723.834 11.008 11.008 0 0 0 12.92.8zm9.226 4.994a4.915 4.915 0 0 1-1.918 2.246 8.36 8.36 0 0 1-.273 8.303 4.89 4.89 0 0 1 1.632 2.54 11.156 11.156 0 0 0 .559-13.089zM3.41 7.932A3.41 3.41 0 0 0 0 11.342a3.41 3.41 0 0 0 3.41 3.409 3.41 3.41 0 0 0 3.41-3.41 3.41 3.41 0 0 0-3.41-3.41zm2.027 7.866a4.908 4.908 0 0 1-2.915.358 11.1 11.1 0 0 0 7.991 6.698 11.234 11.234 0 0 0 2.422.249 4.879 4.879 0 0 1-.999-2.85 8.484 8.484 0 0 1-.836-.136 8.304 8.304 0 0 1-5.663-4.32zm11.405.928a3.41 3.41 0 0 0-3.41 3.41 3.41 3.41 0 0 0 3.41 3.41 3.41 3.41 0 0 0 3.41-3.41 3.41 3.41 0 0 0-3.41-3.41z"/></svg>
+  <text x="53" y="25" fill="#f0f1f3" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">Linux / Ubuntu</text>
+  <text x="53" y="40" fill="#f1797c" font-family="monospace" font-size="9" letter-spacing=".65">SYSTEM</text>
+  <path d="M164 9h4v4" fill="none" stroke="#717780" stroke-width="1.2"/>
 </svg>

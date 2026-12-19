@@ -1,76 +1,73 @@
 <p align="center">
-  <img src="assets/waty-industrial-hero.svg" alt="WaTY — AI-oriented developer in training" width="100%" />
+  <img src="assets/waty-industrial-hero.svg" alt="WaTY-R — developer in training" width="100%" />
 </p>
 
-<p align="center">
-  <strong>BEGINNER • CURRENTLY LEARNING • BUILDING STEP BY STEP</strong>
-</p>
+<p align="center"><strong>Davit Ayvazyan</strong> · Yerevan, Armenia</p>
 
-## `01 // ABOUT`
+## About
 
-Hi, I’m **Davit Ayvazyan**, also known as **WaTY-R**. I’m a beginner developer exploring **AI-assisted development** and learning the fundamentals of software engineering one project at a time.
+I’m WaTY-R, a beginner developer learning programming and software engineering. I’m exploring AI-assisted development while practicing the fundamentals through small projects.
 
-I’m still learning the technologies listed below. They represent what I’m currently studying or exploring—not tools I claim to have mastered.
+## Currently learning
 
-## `02 // CURRENTLY LEARNING`
-
-### Programming languages & web
+### Languages & web
 
 <p>
-  <img src="assets/badges/c.svg" alt="C — learning" />
-  <img src="assets/badges/cpp.svg" alt="C++ — learning" />
-  <img src="assets/badges/csharp.svg" alt="C sharp — learning" />
-  <img src="assets/badges/javascript.svg" alt="JavaScript — learning" />
-  <img src="assets/badges/python.svg" alt="Python — learning" />
-  <img src="assets/badges/java.svg" alt="Java — learning" />
-  <img src="assets/badges/html.svg" alt="HTML — learning" />
-  <img src="assets/badges/css.svg" alt="CSS — learning" />
+  <img src="assets/badges/c.svg" alt="C" />
+  <img src="assets/badges/cpp.svg" alt="C++" />
+  <img src="assets/badges/csharp.svg" alt="C#" />
+  <img src="assets/badges/javascript.svg" alt="JavaScript" />
+  <img src="assets/badges/python.svg" alt="Python" />
+  <img src="assets/badges/java.svg" alt="Java" />
+  <img src="assets/badges/html.svg" alt="HTML" />
+  <img src="assets/badges/css.svg" alt="CSS" />
 </p>
 
 ### Frameworks & runtime
 
 <p>
-  <img src="assets/badges/react.svg" alt="React — learning" />
-  <img src="assets/badges/nextjs.svg" alt="Next.js — learning" />
-  <img src="assets/badges/django.svg" alt="Django — learning" />
-  <img src="assets/badges/drf.svg" alt="Django REST Framework — learning" />
-  <img src="assets/badges/nodejs.svg" alt="Node.js — learning" />
+  <img src="assets/badges/react.svg" alt="React" />
+  <img src="assets/badges/nextjs.svg" alt="Next.js" />
+  <img src="assets/badges/django.svg" alt="Django" />
+  <img src="assets/badges/drf.svg" alt="Django REST Framework" />
+  <img src="assets/badges/nodejs.svg" alt="Node.js" />
 </p>
 
 ### Tools & workflow
 
 <p>
-  <img src="assets/badges/vscode.svg" alt="Visual Studio Code — learning" />
-  <img src="assets/badges/chatgpt.svg" alt="ChatGPT — exploring" />
-  <img src="assets/badges/codex-cli.svg" alt="Codex CLI — exploring" />
-  <img src="assets/badges/gemini.svg" alt="Gemini — exploring" />
-  <img src="assets/badges/git.svg" alt="Git — learning" />
-  <img src="assets/badges/shell.svg" alt="Shell — learning" />
-  <img src="assets/badges/linux-ubuntu.svg" alt="Linux and Ubuntu — learning" />
-  <img src="assets/badges/github.svg" alt="GitHub — learning" />
-  <img src="assets/badges/figma.svg" alt="Figma — learning" />
-  <img src="assets/badges/bash.svg" alt="Bash — learning" />
+  <img src="assets/badges/vscode.svg" alt="Visual Studio Code" />
+  <img src="assets/badges/git.svg" alt="Git" />
+  <img src="assets/badges/github.svg" alt="GitHub" />
+  <img src="assets/badges/figma.svg" alt="Figma" />
+  <img src="assets/badges/shell.svg" alt="Shell" />
+  <img src="assets/badges/linux-ubuntu.svg" alt="Linux / Ubuntu" />
+  <img src="assets/badges/bash.svg" alt="Bash" />
 </p>
 
-## `03 // AI-ASSISTED LEARNING`
+### AI-assisted learning
 
-I’m exploring how AI tools can support learning and development: asking better questions, understanding unfamiliar code, comparing approaches, and checking my work. AI is part of my learning process; I’m working toward understanding the fundamentals behind the output.
+<p>
+  <img src="assets/badges/chatgpt.svg" alt="ChatGPT" />
+  <img src="assets/badges/codex-cli.svg" alt="Codex CLI" />
+  <img src="assets/badges/gemini.svg" alt="Gemini" />
+</p>
 
-## `04 // NEXT STEPS`
+I use AI tools to explore unfamiliar code, compare approaches, and check my understanding. These technologies reflect what I’m studying and exploring.
 
-- Keep learning programming fundamentals.
-- Practice with small exercises and projects as I go.
-- Improve how I read, explain, and debug code.
-- Build my first web project when I’m ready to choose one.
+## Next steps
 
-## `05 // CONNECT`
+- Practice programming fundamentals with small projects.
+- Improve debugging and code reading skills.
+- Build my first web project.
+
+## Connect
 
 <p>
   <a href="https://github.com/WaTY-R"><img src="assets/github-link.svg" alt="GitHub: WaTY-R" /></a>
-  &nbsp;
   <a href="https://t.me/WaTY_R"><img src="assets/telegram-link.svg" alt="Telegram: @WaTY_R" /></a>
 </p>
 
-<p align="center">
-  <img src="assets/waty-industrial-footer.svg" alt="WaTY — learning by building" width="100%" />
-</p>
+<p align="center"><img src="assets/waty-industrial-footer.svg" alt="Learning by building" width="100%" /></p>
+
+<!-- Icon credits and licenses: THIRD_PARTY_NOTICES.md -->

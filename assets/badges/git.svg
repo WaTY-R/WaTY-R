@@ -1,7 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="154" height="48" viewBox="0 0 154 48" role="img" aria-labelledby="title desc">
-<title id="title">Git — currently learning</title><desc id="desc">Industrial graphite badge with red accent; this skill is currently being learned.</desc>
-<rect x="1" y="1" width="152" height="46" rx="7" fill="#24272b" stroke="#565b60"/>
-<path d="M8 1h4v46H8z" fill="#df4145"/>
-<text x="22" y="20" fill="#f0efec" font-family="Arial,sans-serif" font-size="13" font-weight="700">Git</text>
-<text x="22" y="36" fill="#c14c4f" font-family="monospace" font-size="8" letter-spacing="1.2">TOOL · LEARNING</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="54" viewBox="0 0 176 54" role="img" aria-label="Git — VERSION CONTROL">
+  <title>Git</title>
+  <defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#30343a"/><stop offset="1" stop-color="#1d2025"/></linearGradient></defs>
+  <rect x="1" y="1" width="174" height="52" rx="9" fill="url(#panel)" stroke="#51565e"/>
+  <path d="M11 2h27" stroke="#ee4b50" stroke-width="2" stroke-linecap="round"/>
+  <rect x="8" y="9" width="36" height="36" rx="7" fill="#181b20" stroke="#42474f"/>
+  <svg x="15" y="16" width="22" height="22" viewBox="0 0 24 24" fill="#e6e8ec" color="#e6e8ec"><path d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z"/></svg>
+  <text x="53" y="25" fill="#f0f1f3" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">Git</text>
+  <text x="53" y="40" fill="#f1797c" font-family="monospace" font-size="9" letter-spacing=".65">VERSION CONTROL</text>
+  <path d="M164 9h4v4" fill="none" stroke="#717780" stroke-width="1.2"/>
 </svg>

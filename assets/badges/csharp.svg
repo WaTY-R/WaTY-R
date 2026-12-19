@@ -1,7 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="154" height="48" viewBox="0 0 154 48" role="img" aria-labelledby="title desc">
-<title id="title">C# — currently learning</title><desc id="desc">Industrial graphite badge with red accent; this skill is currently being learned.</desc>
-<rect x="1" y="1" width="152" height="46" rx="7" fill="#24272b" stroke="#565b60"/>
-<path d="M8 1h4v46H8z" fill="#df4145"/>
-<text x="22" y="20" fill="#f0efec" font-family="Arial,sans-serif" font-size="13" font-weight="700">C#</text>
-<text x="22" y="36" fill="#c14c4f" font-family="monospace" font-size="8" letter-spacing="1.2">LANG · LEARNING</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="54" viewBox="0 0 176 54" role="img" aria-label="C# — LANGUAGE">
+  <title>C#</title>
+  <defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#30343a"/><stop offset="1" stop-color="#1d2025"/></linearGradient></defs>
+  <rect x="1" y="1" width="174" height="52" rx="9" fill="url(#panel)" stroke="#51565e"/>
+  <path d="M11 2h27" stroke="#ee4b50" stroke-width="2" stroke-linecap="round"/>
+  <rect x="8" y="9" width="36" height="36" rx="7" fill="#181b20" stroke="#42474f"/>
+  <svg x="15" y="16" width="22" height="22" viewBox="0 0 128 128" fill="#e6e8ec" color="#e6e8ec"><path d="M117.5 33.5l.3-.2c-.6-1.1-1.5-2.1-2.4-2.6L67.1 2.9c-.8-.5-1.9-.7-3.1-.7-1.2 0-2.3.3-3.1.7l-48 27.9c-1.7 1-2.9 3.5-2.9 5.4v55.7c0 1.1.2 2.3.9 3.4l-.2.1c.5.8 1.2 1.5 1.9 1.9l48.2 27.9c.8.5 1.9.7 3.1.7 1.2 0 2.3-.3 3.1-.7l48-27.9c1.7-1 2.9-3.5 2.9-5.4V36.1c.1-.8 0-1.7-.4-2.6zm-53.5 70c-21.8 0-39.5-17.7-39.5-39.5S42.2 24.5 64 24.5c14.7 0 27.5 8.1 34.3 20l-13 7.5C81.1 44.5 73.1 39.5 64 39.5c-13.5 0-24.5 11-24.5 24.5s11 24.5 24.5 24.5c9.1 0 17.1-5 21.3-12.4l12.9 7.6c-6.8 11.8-19.6 19.8-34.2 19.8zM115 62h-3.2l-.9 4h4.1v5h-5l-1.2 6h-4.9l1.2-6h-3.8l-1.2 6h-4.8l1.2-6H94v-5h3.5l.9-4H94v-5h5.3l1.2-6h4.9l-1.2 6h3.8l1.2-6h4.8l-1.2 6h2.2v5zm-12.7 4h3.8l.9-4h-3.8z"/></svg>
+  <text x="53" y="25" fill="#f0f1f3" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">C#</text>
+  <text x="53" y="40" fill="#f1797c" font-family="monospace" font-size="9" letter-spacing=".65">LANGUAGE</text>
+  <path d="M164 9h4v4" fill="none" stroke="#717780" stroke-width="1.2"/>
 </svg>
