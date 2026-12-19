@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">WaTY — AI-oriented developer in training</title>
+  <desc id="desc">Industrial red and graphite banner with blueprint grid and a rotating mechanical dial.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17191c"/><stop offset="1" stop-color="#292d31"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9ba1a6" stroke-opacity=".11" stroke-width="1"/></pattern>
+    <pattern id="stripes" width="18" height="18" patternTransform="rotate(35)" patternUnits="userSpaceOnUse"><rect width="8" height="18" fill="#e44646"/></pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#000" flood-opacity=".5"/></filter>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <path d="M0 0h17v320H0z" fill="#df4145"/>
+  <path d="M1000 0h200v320h-200z" fill="url(#stripes)" opacity=".12"/>
+  <g transform="translate(1014 160)" filter="url(#shadow)">
+    <circle r="101" fill="#202327" stroke="#70777e" stroke-width="3"/>
+    <circle r="83" fill="none" stroke="#e44646" stroke-width="2" stroke-dasharray="3 9"/>
+    <g fill="#9ca2a7"><path d="M-4-99h8v18h-8z"/><path d="M-4 81h8v18h-8z"/><path d="M81-4h18v8H81z"/><path d="M-99-4h18v8h-18z"/></g>
+    <g fill="#d94a4d"><path d="M-3-76h6v15h-6z" transform="rotate(45)"/><path d="M-3-76h6v15h-6z" transform="rotate(135)"/><path d="M-3-76h6v15h-6z" transform="rotate(225)"/><path d="M-3-76h6v15h-6z" transform="rotate(315)"/></g>
+    <circle r="49" fill="#2d3237" stroke="#555c62" stroke-width="2"/>
+    <text x="0" y="10" text-anchor="middle" font-family="Arial,sans-serif" font-size="35" font-weight="800" fill="#f0efec">W</text>
+    <path d="M0-61V-38" stroke="#e44646" stroke-width="4" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/></path>
+  </g>
+  <text x="72" y="135" fill="#f0efec" font-family="Arial,sans-serif" font-size="68" font-weight="800" letter-spacing="3">WaTY</text>
+  <rect x="74" y="158" width="72" height="5" rx="2.5" fill="#e44646"/>
+  <text x="72" y="207" fill="#c1c4c7" font-family="Arial,sans-serif" font-size="23" letter-spacing="2">AI-ORIENTED DEVELOPER IN TRAINING</text>
+  <text x="74" y="250" fill="#8f969c" font-family="monospace" font-size="14" letter-spacing="3">LEARN // BUILD // UNDERSTAND</text>
+  <text x="1132" y="296" text-anchor="end" fill="#8f969c" font-family="monospace" font-size="11" letter-spacing="2">FIELD NOTES · 001</text>
+</svg>

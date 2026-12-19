@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="88" viewBox="0 0 1200 88" role="img" aria-labelledby="t d">
+  <title id="t">WaTY — learning by building</title><desc id="d">Graphite footer with a red technical line.</desc>
+  <defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#aaa" stroke-opacity=".12"/></pattern></defs>
+  <rect width="1200" height="88" rx="12" fill="#202327"/><rect width="1200" height="88" rx="12" fill="url(#g)"/>
+  <path d="M24 44h205l16-16h140" fill="none" stroke="#e44646" stroke-width="2"/><circle cx="385" cy="28" r="4" fill="#e44646"/>
+  <text x="600" y="50" text-anchor="middle" fill="#d6d7d8" font-family="monospace" font-size="14" letter-spacing="3">LEARNING BY BUILDING · ONE STEP AT A TIME</text>
+  <path d="M816 60h140l16-16h204" fill="none" stroke="#e44646" stroke-width="2"/><circle cx="816" cy="60" r="4" fill="#e44646"/>
+</svg>
